@@ -28,7 +28,7 @@ jobs:
       - name: Run With Empty Client And Secret
         id: empty_client_secret
         continue-on-error: true
-        uses: ./
+        uses: $/
         with:
           project_name: ${{ github.event.repository.name }}-tests
           base_uri: ${{ secrets.CX_BASE_URI }}
@@ -47,7 +47,7 @@ jobs:
       - name: Valid Scenario
         id: valid_scenario
         continue-on-error: true
-        uses: ./
+        uses: $/
         with:
           project_name: ${{ github.event.repository.name }}-tests
           base_uri: ${{ secrets.CX_BASE_URI }}
@@ -88,7 +88,7 @@ jobs:
       - name: Test With Wrong Preset Name
         id: preset_name_test
         continue-on-error: true
-        uses: ./
+        uses: $/
         with:
           project_name: ${{ github.event.repository.name }}-tests
           base_uri: ${{ secrets.CX_BASE_URI }}
@@ -115,7 +115,7 @@ jobs:
       - name: Valid Scenario With Source Path
         id: valid_scenario_source_path
         continue-on-error: true
-        uses: ./
+        uses: $/
         with:
           project_name: ${{ github.event.repository.name }}-tests
           base_uri: ${{ secrets.CX_BASE_URI }}
