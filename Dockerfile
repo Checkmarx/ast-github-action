@@ -1,5 +1,5 @@
 # Use AST Base image
-FROM checkmarx/ast-cli:2.3.73@sha256:a0dda4aa318f76304648548fcfb4677b61d81b7c67b517f54c9f2d6b6803acc7
+FROM checkmarx/ast-cli:2.3.75@sha256:8c58724dddce18d2f02e4ebb34e02afaf981c112f9c7ca8d30fa6ab18717d502
 # Docker actions must be run by the default Docker user (root).
 USER root
 
