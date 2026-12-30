@@ -3,9 +3,6 @@
 # Format: CVE-XXXX-XXXXX or GHSA-xxxx-xxxx-xxxx
 # Optional: exp=2026-12-31 (expiry date to re-evaluate)
 
-# Wolfi OS Layer (inherited from checkmarx/ast-cli:2.3.55)
-CVE-2026-6791 # glibc fixed version available in newer base images
-
 # Go Binary Dependencies
 # Syft (SBOM generation)
 CVE-2026-33481 # Syft improper temporary file cleanup, fixed in v1.42.3
@@ -23,7 +20,7 @@ CVE-2026-48978 # oras-go bearer token realm hijacking
 # Go Standard Library
 CVE-2026-39822 # Root escape via symlink + trailing slash
 CVE-2026-42505 # ECH privacy leak in crypto/tls
-
-# Wolfi OS Layer (inherited from checkmarx/ast-cli:2.3.63)
-CVE-2026-38753 exp=2026-XX-XX # busybox awk_sub() DoS, fixed in 1.38.0-r0, pending base image update
-CVE-2026-38754 exp=2026-XX-XX # busybox ash.c heap overflow, fixed in 1.38.0-r0, pending base image update
+CVE-2026-97044 # net/http unrestricted DNS label length DoS, fixed in Go 1.26.12 / 1.27.5 (cx binary built with 1.26.10); fix released in CLI
+CVE-2026-97048 # net/http Content-Type/Content-Disposition header handling, fixed in Go 1.26.12 / 1.27.5; fix released in CLI
+CVE-2026-97049 # net/http Content-Disposition small field/file name handling, fixed in Go 1.26.12 / 1.27.5; fix released in CLI
+CVE-2026-97053 # crypto/tls HTTPS proxy content observation, fixed in Go 1.26.12 / 1.27.5; fix released in CLI
